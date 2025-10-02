@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userapidb
+    username: postgres        # change if different
+    password: '@lkaesar'      # change to your password
+  jpa:
+    hibernate:
+      ddl-auto: update        # dev only
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+  application:
+    name: apihealth
+
+server:
+  port: 8080
